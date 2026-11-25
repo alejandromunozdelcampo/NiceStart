@@ -26,7 +26,11 @@ class Signup : AppCompatActivity() {
 
     // Method for Signup button
     fun openMain(v: View?) {
-        val intent = Intent(this@Signup, Main::class.java)
+        val intent = Intent(this@Signup, Signup::class.java)
+        startActivity(intent)
+    }
+    fun openSignup(v: View?) {
+        val intent = Intent(this@Signup, Signup::class.java)
         startActivity(intent)
     }
 }
